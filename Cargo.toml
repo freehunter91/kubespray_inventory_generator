@@ -1,0 +1,11 @@
+[package]
+name = "kubespray_inventory_generator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+kube = { version = "0.88", features = ["runtime", "derive"] }
+k8s-openapi = { version = "0.21.1", features = ["v1_24"] } # 사용 중인 쿠버네티스 버전에 맞춰 조절
+tokio = { version = "1", features = ["full"] }
+anyhow = "1.0"
+log = "0.4"
